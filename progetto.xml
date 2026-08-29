@@ -1,0 +1,433 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="stile.xsl"?>
+<!DOCTYPE TEI SYSTEM "tei_all.dtd">
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader>
+    <!-- Metadati del progetto -->
+    <fileDesc>
+        <titleStmt>
+            <title>Edizione digitale de "La Rassegna Settimanale"</title>
+            <title type="sub">Articoli selezionati di autori vari</title>
+            <respStmt>
+                <resp>Edizione a cura di</resp>
+                <name>Laura Ferroni</name>
+            </respStmt>
+        </titleStmt>
+        
+        <publicationStmt>
+            <publisher>Università di Pisa</publisher>
+            <date>a.a. 2024/2025</date>
+        </publicationStmt>
+        
+        <sourceDesc>
+            <bibl>
+                <title level="j">La Rassegna Settimanale</title>
+                <biblScope unit="volume">8</biblScope>
+                <biblScope unit="issue">206, 208</biblScope>
+                <date when="1881">1881</date>
+            </bibl>
+        </sourceDesc>
+    </fileDesc>
+</teiHeader>
+  
+<facsimile>
+    <!-- Collegamento alle immagini e zone -->
+    <!-- articolo 1 pag 1 -->
+    <surface xml:id="pag1">
+    <graphic url='images/pag1.jpg' width='1164px' height='1656px' />
+        <zone xml:id="pag1_titolo" ulx="74" uly="101" lrx="561" lry="148" />
+        <zone xml:id="pag1_par1" ulx="58" uly="149" lrx="569" lry="429" />
+        <zone xml:id="pag1_par2" ulx="62" uly="427" lrx="573" lry="734" />
+        <zone xml:id="pag1_par3" ulx="64" uly="732" lrx="570" lry="919" />
+        <zone xml:id="pag1_par4" ulx="68" uly="920" lrx="574" lry="1524" />
+        <zone xml:id="pag1_par5" ulx="100" uly="1522" lrx="577" lry="1550" />
+        <zone xml:id="pag1_par6" ulx="582" uly="101" lrx="1086" lry="338" />
+        <zone xml:id="pag1_par7" ulx="710" uly="336" lrx="991" lry="373" />
+        <zone xml:id="pag1_par8" ulx="586" uly="373" lrx="1091" lry="395" />
+        <zone xml:id="pag1_par9" ulx="585" uly="395" lrx="1091" lry="698" />
+        <zone xml:id="pag1_par10" ulx="586" uly="697" lrx="1095" lry="1062" />
+        <zone xml:id="pag1_par11" ulx="588" uly="1061" lrx="1096" lry="1211" />
+        <zone xml:id="pag1_par12" ulx="589" uly="1212" lrx="1095" lry="1490" />
+        <zone xml:id="pag1_par13" ulx="658" uly="1492" lrx="1008" lry="1528" />
+        <zone xml:id="pag1_citazione" ulx="957" uly="1527" lrx="1073" lry="1550" />
+    </surface>
+
+    <!-- articolo 1 pag 2 -->
+    <surface xml:id="pag2">
+    <graphic url='images/pag2.jpg' width='1123px' height='1647px' />
+        <zone xml:id="pag2_par1" ulx="32" uly="96" lrx="541" lry="379" />
+        <zone xml:id="pag2_par2" ulx="35" uly="376" lrx="544" lry="508" />
+        <zone xml:id="pag2_par3" ulx="34" uly="507" lrx="545" lry="677" />
+        <zone xml:id="pag2_par4" ulx="34" uly="676" lrx="545" lry="851" />
+        <zone xml:id="pag2_par5" ulx="33" uly="851" lrx="547" lry="1002" />
+        <zone xml:id="pag2_firma" ulx="360" uly="1008" lrx="520" lry="1026" />
+    </surface>
+
+    <!-- articolo 2 pag 2 -->
+    <surface xml:id="pag2.0">
+    <graphic url='images/pag2.jpg' width='1123px' height='1647px' />
+        <zone xml:id="pag2.0_titolo" ulx="167" uly="1043" lrx="419" lry="1068" />
+        <zone xml:id="pag2.0_par1" ulx="39" uly="1072" lrx="550" lry="1544" />
+        <zone xml:id="pag2.0_par2" ulx="552" uly="101" lrx="1055" lry="291" />
+        <zone xml:id="pag2.0_par3" ulx="552" uly="291" lrx="1058" lry="725" />
+        <zone xml:id="pag2.0_par4" ulx="557" uly="725" lrx="1060" lry="1501" />
+        <zone xml:id="pag2.0_nota" ulx="587" uly="1522" lrx="1063" lry="1542" />
+    </surface>
+
+    <!-- articolo 2 pag 3 -->
+    <surface xml:id="pag3">
+    <graphic url='images/pag3.jpg' width='1136px' height='1639px' />
+        <zone xml:id="pag3_par1" ulx="53" uly="86" lrx="574" lry="1377" />
+        <zone xml:id="pag3_par2" ulx="63" uly="1377" lrx="571" lry="1524" />
+        <zone xml:id="pag3_par3" ulx="575" uly="85" lrx="1081" lry="191" />
+        <zone xml:id="pag3_par4" ulx="575" uly="191" lrx="1087" lry="665" />
+        <zone xml:id="pag3_par5" ulx="580" uly="664" lrx="1089" lry="1465" />
+        <zone xml:id="pag3_note" ulx="596" uly="1480" lrx="1054" lry="1524" />
+    </surface>
+
+    <!-- articolo 2 pag 4 -->
+    <surface xml:id="pag4">
+    <graphic url='images/pag4.jpg' width='1125px' height='1645px' />
+        <zone xml:id="pag4_par1" ulx="38" uly="93" lrx="548" lry="204" />
+        <zone xml:id="pag4_par2" ulx="36" uly="201" lrx="547" lry="928" />
+        <zone xml:id="pag4_par3" ulx="40" uly="930" lrx="544" lry="975" />
+        <zone xml:id="pag4_firma" ulx="448" uly="951" lrx="518" lry="973" />
+    </surface>
+
+    <!-- bibliografia 1 -->
+    <surface xml:id="biblio1">
+    <graphic url='images/biblio1.jpg' width='1135px' height='1680px' />
+        <zone xml:id="biblio1_titolo" ulx="563" uly="659" lrx="1066" lry="704" />
+        <zone xml:id="biblio1_par1" ulx="563" uly="706" lrx="1072" lry="1550" />
+    </surface>
+
+    <!-- bibliografia 2 -->
+    <surface xml:id="biblio2">
+    <graphic url='images/biblio2.jpg' width='1133px' height='1695px' />
+        <zone xml:id="biblio2_titolo" ulx="61" uly="122" lrx="566" lry="170" />
+        <zone xml:id="biblio2_par1" ulx="59" uly="170" lrx="564" lry="467" />
+        <zone xml:id="biblio2_par2" ulx="61" uly="468" lrx="569" lry="790" />
+        <zone xml:id="biblio2_par3" ulx="61" uly="791" lrx="572" lry="900" />
+    </surface>
+
+    <!-- notizie -->
+    <surface xml:id="notizie">
+    <graphic url='images/notizie.jpg' width='1133px' height='1695px' />
+        <zone xml:id="notizie_titolo" ulx="786" uly="948" lrx="895" lry="974" />
+        <zone xml:id="notizie_par1" ulx="586" uly="978" lrx="1088" lry="1013" />
+        <zone xml:id="notizie_par2" ulx="585" uly="1026" lrx="1090" lry="1104" />
+        <zone xml:id="notizie_par3" ulx="586" uly="1102" lrx="1089" lry="1183" />
+        <zone xml:id="notizie_par4" ulx="584" uly="1192" lrx="1090" lry="1289" />
+        <zone xml:id="notizie_par5" ulx="585" uly="1299" lrx="1090" lry="1374" />
+        <zone xml:id="notizie_par6" ulx="583" uly="1382" lrx="1089" lry="1420" />
+        <zone xml:id="notizie_par7" ulx="583" uly="1429" lrx="1089" lry="1471" />
+        <zone xml:id="notizie_firma1" ulx="653" uly="1479" lrx="949" lry="1499" />
+        <zone xml:id="notizie_firma2" ulx="654" uly="1508" lrx="951" lry="1529" />
+        <zone xml:id="notizie_data" ulx="788" uly="1539" lrx="1067" lry="1560" />
+    </surface>
+</facsimile>
+
+<text>
+<body>
+    <!-- Trascrizione codificata degli articoli -->
+    <div type="articolo1">
+    <pb facs="pag1"/>
+    <p facs="pag1_par1">Nelle vicinanze di <placeName>Sulmona</placeName>, e proprio al sud della <placeName>Badia Morronese</placeName>, 
+        scaturisce una grossa vena d’acqua che si chiama <geogName>Fonte d’Amore</geogName>. 
+        Or da questa fonte agli avanzi di una villa, che la tradizione dice di <persName>Ovidio</persName>, 
+        non c’è che una breve ma faticosa salita. Chi vuole ascendervi, con non molto disagio, 
+        tenga la via che mena alle <placeName>Caprarecce</placeName>, e quindi volga a settentrione. 
+        Prima di giungere si abbatterà in ruderi di muraglie che forse appartennero agli annessi e connessi dell’edificio principale. 
+        Altri ruderi vedrà più in alto, presso l’eremo del Papa <quote>che per viltade fece il gran rifiuto</quote>.  
+        E quell’eremo, con un disordinato gruppo di scogli, sembra che si affacci penzolone sulle venerate reliquie 
+        della creduta casa rurale di <persName>Ovidio</persName>.</p>
+    <p facs="pag1_par2">Ad attestare la magnificenza di questa villa, rimane ancora, dopo lungo volgere di secoli, 
+        un muraglione a opera reticolata, lungo 70 metri e alto 10, dove più dove meno. 
+        Il <persName>Torcia</persName>, nell’<title level="m">Itinerario nazionale pel paese dei Peligni</title>, vi contò 12 stanze o conclavi: 
+        io, invece, ne ho contati 13. Lascio poi fantasticare agli eruditi e ai poeti dove fossero i triclinii, 
+        l’impluvio, le biblioteche, i musei, le gallerie, il laureato, il pergolato, il boschetto, l’uccelliera, ecc. 
+        Ma perché io avrei scoperto, anni dietro, presso quelle rovine, una necropoli niente indifferente con lapidi, vasi, monete? 
+        Perché nelle pergamene del <date when="1200">1200</date> si parla di un <placeName>Saizzano</placeName> nel luogo dov’è <geogName>Fonte d’Amore</geogName>? 
+        Non sarebbe forse un pietoso e simpatico inganno il voler ripetere ancora che i su descritti avanzi appartennero alla villa del nostro Poeta?</p>
+    <p facs="pag1_par3"><quote>Oh che calce!</quote> sclamò un contadino, che mi accompagnava in una recente visita fatta al monumento, 
+        mentre tentava invano di staccare una pietruzza da uno di quei muri. 
+        <quote>La calce di oggi</quote>, seguitava a dire, <quote>è come un cretone; ma, l’antica, era <mentioned>calce delle sette potenze</mentioned>. 
+        Quando nostro <persName>Signore G. Cristo</persName> soffrì tutti quei malanni che gli fecero soffrire, 
+        ricevette anche da un briccone di fariseo una manata di calce in faccia. D’allora la calce perdè le <mentioned>sette potenze</mentioned></quote>.</p>
+    <p facs="pag1_par4"> Il sole tramontava, e noi giù per la china. 
+        <quote>Dimmi, diss’io alla guida: hai visto mai nessuno scavare tra quelle macerie, da che ti trovi in questi luoghi?</quote> <lb/> 
+        <quote>Altro!</quote> rispose: <quote>c’è dei cavatesori che vengono spesso a tentare; ma il tesoro non si può prendere.</quote> <lb/> 
+        <quote>O perchè?</quote> <lb/>
+        <quote>Perchè <persName>’Viddio</persName> (<persName>Ovidio</persName>) non lo permette. Ogni anno, nella vigilia dell’Annunziata, a mezzanotte, 
+        l’ombra di <persName>’Viddio</persName> va in carrozza tra quelle ruine, e con tanto fracasso, da rassomigliare al treno delle strade ferrate. 
+        Se uno andasse allora nelle <foreign>potéche</foreign> (botteghe, conclavi,) di <persName>’Viddio</persName>, e <mentioned>pennerasse</mentioned> (forse da pondere) i tre mucchi di monete d’oro, 
+        che vi si trovano nascosti; ossia, se arrivasse a prendere una sola di quelle monete, ogni incantamento cesserebbe, 
+        e si potrebbe continuare l’operazione del prendere a portar via a tutto comodo, anche di giorno. Ma chi ci si mettesse passerebbe brutti pericoli; 
+        chè se nel frattempo ritornasse <persName>’Viddio</persName>, farebbe venire un finimondo; scompiglierebbe tutto; e chi sa che i cavatesori in un attimo non si trovassero sulla cima della Maiella? 
+        Io conobbi un negromante che ci si provò in compagnia di molti contadini; ma poichè <persName>’Viddio</persName> voleva un’anima innocente in sacrifizio, fu un vedere e non toccare. 
+        Tre grossi serpenti stavano a guardia dei tre mucchi. V’erano poi anche lupi, orsi, leoni, tigri, che minacciavano di divorare chiunque si avvicinava. 
+        Era però sempre uno spauracchio. Se ci fosse stata gente coraggiosa, si sarebbe <mentioned>pennerato</mentioned> il denaro, e avrebbero riportato a casa le bisacce piene…</quote></p>
+    <p facs="pag1_par5">È anche tradizione che la casa di <persName>Ovidio</persName>, in <placeName>Sulmona</placeName>, stesse dov’è oggi l’abitazione del <persName>Marchese Mazara</persName>. 
+        Si vuole che di là, per un sotterraneo, i <persName>Nasoni</persName> potessero accedere al <placeName>Tempio di Giove</placeName>, ridotto poi a chiesa cristiana, dal titolo di <placeName>Santa Maria della Tomba</placeName>. 
+        E, fino a pochi anni addietro, era in questa chiesa un ambone medievale di eccellente lavoro, i cui pezzi poi andarono ad abbellire case e ville di qualche signore. 
+        Domandate pure ai nostri vecchi a che serviva quell’ambone; e vi risponderanno tutti: Là predicava <persName>’Viddio</persName>. 
+        E conchiuderanno con ripetervi questi versi tradizionali che sono, come ognun vede, la parafrasi di un distico ovidiano:</p>
+    <p facs="pag1_par7"><quote><placeName>Sulmona</placeName> bella, ’ndove <persName>’Viddio</persName> nacque,
+        Circondata di monti e copiosa d’acque.</quote></p>
+    <p facs="pag1_par8">Quanto è tenace nel popolo la memoria degli uomini grandi!</p>
+    <p facs="pag1_par9">Nel fronte dell’antico <placeName>Palazzo Municipale</placeName> si vedeva, non è molto tempo, una delle statue di <persName>Ovidio</persName> in pietra paesana; 
+        e posava su una mensola con questa iscrizione: <foreign>Publius Ovidius Naso Poeta Sulmonensis</foreign>. Aveva sospeso sul capo un baldacchino contornato di frange, della stessa pietra. 
+        Ma, ridotto poi quell’edificio ad altro uso, la statua fu portata via e gittata in un canto dell’<placeName>Ospedale Civico</placeName>, donde la trasse finalmente la compassione di alcuni; 
+        e ora trovasi nell’atrio del <placeName>Collegio</placeName> che d’intitola dal Poeta cittadini. La statua è alta m. 1,93; ha un abito che pare di frate, col sanrocchetto; 
+        ha un libro in mano, dove sono scolpite le iniziali del noto mezz’esametro: <foreign>Sulmo mihi patria est</foreign>; poggia i piedi sopra un librone borchiato; ha il capo coronato di alloro. 
+        La sola testa però è espressiva.</p>
+    <p facs="pag1_par10">Dicono che questa statua non sia d’<persName>Ovidio</persName>, perchè medievale. 
+        Si crede, invece, che sia di <persName>Francesco Marco Barbato</persName> che il <persName>Petrarca</persName> chiamava <foreign>Barbatus meus Sulmonensis amicus optimus</foreign> (Lib. III, Epist. IV).
+        Ma l’iscrizione del piedistallo? – Il <persName>Racioppi</persName>, nel <title level="m">Regno delle due Sicilie descritto e illustrato</title>, crede piuttosto che rappresentasse <persName>Remigio Fiorentino</persName>, 
+        traduttore dell’epistole eroiche ovidiane stampate nel <date when="1554">1554</date>. Ma allora, oltre alla solita iscrizione della base, 
+        come spiegare lo stile scultorio che è anteriore alla seconda metà del Cinquecento? E poi un traduttore col lauro? 
+        E come si sarebbe mutata così subito la notizia del fatto, se la statua avesse rappresentato altri e non <persName>Ovidio</persName>? 
+        Io per me credo più probabile che l’artista in questa statua volle rappresentare proprio <persName>Ovidio</persName>: chè, se lo  raffigurò con abiti medievali, 
+        non deve far meraviglia, sapendosi che non è rarissimo di veder rappresentati personaggi antichi con abiti o costumo moderni.</p>
+    <p facs="pag1_par11">Innanzi a questa statua, i nostri maggiori si levavano riverenti il cappello. 
+        Per loro, <persName>Ovidio</persName> sarà stato un mago, un negromante, un predicatore; ma sempre un grand’uomo. 
+        <quote>E così la sapienza, dice a tal proposito <persName>Atto Vannucci</persName>, quantunque sotto forme svariate e strane talvolta, 
+        è sempre dall’universale ammirata e onorata</quote> (Stud. Stor. e Mor. intorno alla letter. lat.).</p>
+    <p facs="pag1_par12">A ventun’ora e mezzo del <date when="1706-11-03">3 novembre 1706</date>, un violento terremoto, come nota un Anonimo contemporaneo. 
+        Fu allora che cadde anche la Porta del Salvatore, dov’era un busto di marmo, che pure generalmente si attribuisce ad <persName>Ovidio</persName>. 
+        Ecco poi come andò a finire. Mi servirò delle sole testimonianze di storici abruzzesi. L’<persName>Antinori</persName> così si esprime: 
+        <quote>L’immagine in marmo fino, a mezzo busto, è serbata in <placeName>Sulmona</placeName> nella casa de’ Tabassi</quote> (Memorie stor. delle tre prov. degli Abruz., vol. 1., pag. 183). 
+        Il <persName>Di Pietro</persName>, nelle <title level="m">Memorie storiche della città di Sulmona</title>, conferma il fatto; ma crede che quel busto fossi di <persName>Solimo</persName>, fondatore di <placeName>Sulmona</placeName>, seconda la fantasia di alcuni e di <persName>Ovidio</persName> stessa che scriveva:</p>
+    <p facs="pag1_par13"><quote><foreign>Hujus erat Solymus Phrygia comes unus ab Ida,
+        A quo Sulmouis moenia nomen habeat.</foreign></quote> (Fast. Lib. IV)</p>
+    </div>
+
+    <!-- articolo 1 pag 2 -->
+    <div type="articolo1.0">
+    <pb facs="pag2"/>
+    <p facs="pag2_par1">I signori fratelli <persName>De Sanctis</persName>, per altro, nelle loro <title level="m">Notizie storiche e topogr. della città di Sulmona, 
+        umiliate all’amabilissimo ed invittissimo monarca delle due Sicilie Ferdinando IV</title>, supposero che <placeName>Sulmona</placeName> fosse <quote>molto più antica della venuta di <persName>Solimo</persName></quote>. 
+        La tradizione che quel busto fosse di <persName>Solimo</persName>, non sembra che rimonti al di là del secolo passato, 
+        dacchè trovo nel Ms. del patrio storico <persName>De Mattheis</persName>, di epoca anteriore, il seguente notevolissimo passo: 
+        <quote>Due statue sono in <placeName>Sulmona</placeName> di questo Poeta (<persName>Ovidio</persName>): una stimata più antica, riposa sopra la porta della Città, detta Porta Salvatore; 
+        l’altra con una toga talare è collocata nel palazzo della medesima Città con questo titolo: <foreign>P. Ovidius Naso</foreign> ecc.</quote> Dov’è qui nominato <persName>Solimo</persName>?</p>
+    <p facs="pag2_par2">A ogni modo, prima del terremoto del <date when="1706">1706</date>, quel busto trovatasi nella Porta del Salvatore, oggi Porta del Vecchio; ma, dopo la catastrofe, 
+        <quote>fu dato a conservare</quote> (dice il citato <persName>Di Pietro</persName>) <quote>alla <placeName>Casa de’ Signori Tabassi</placeName>, come quella del più vicino <persName>Patrizio</persName>, abitante incontro alla <placeName>Chiesa dei PP. Minori Conventuali</placeName></quote>.</p>
+    <p facs="pag2_par3">Ma si obbietterà: Chi vide mai quella statua nel <placeName>palazzo Tabassi</placeName>? 
+        L’obbiezione non regge; perchè la statua fu veduta da un contemporaneo, dal <persName>Valignani</persName>, che a questo proposito testifica: 
+        <quote>Ed ho veduto in casa di <persName>Giovannantonio Tabassi</persName>, gentiluomo mio amicissimo, la di lui statua antichissima (di <persName>Ovidio</persName>) e forse de’ suoi tempo, 
+        che ’l di lui buon gusto salvò dalle ruine del tremuoto del <date when="1706">1706</date>.</quote> (<placeName>Chieti</placeName>, <title level="m">Centuria di sonetti storici</title>, annotaz. dell’autore. pag. 110).</p>
+    <p facs="pag2_par4">Quando poi, per divisioni di famiglia, verso la fine del secolo passato, <persName>Don Giannantonio Tabassi</persName> si trapiantò a <placeName>Celano</placeName>, 
+        portando con sé la pregevole statua, il <orgName>Municipio di Sulmona</orgName> ne fece una discussione e, in una seduta decurionale del <date when="1792-11-18">18 novembre 1792</date>, 
+        venne a questa conclusione: <quote>Richiedersi (la statua) ad esso <persName>D. Giannantonio</persName>, acciò la restituisca alla città, e trovandosi renitente, si costringa con la via giudiziaria</quote>.</p>
+    <p facs="pag2_par5">In seguito, più volte, fu reclamato lo stesso monumento; ma, non so per quali ragioni, la cosa rimase sempre indecisa. 
+        Ora poi che il prezioso marmo si dice portato a <placeName>Napoli</placeName>, perchè un antiquario francese ne vuol fare acquisto, 
+        il <orgName>Municipio</orgName> ha messo finalmente la lite in mano della giustizia. E qui lo storico si ritira nel santuario della prudenza, 
+        desiderando che tutto finisca d’amore e d’accordo.</p>
+    <p facs="pag2_firma"><persName>ANTONIO DE NINO</persName>.</p>
+    </div>
+
+    <!-- articolo 2 pag 2 -->
+    <div type="articolo2.0">
+    <pb facs="pag2.0"/>
+    <p facs="pag2.0_par1">Quanto sia difficile che un romanzo, oltre ad essere un vero romanzo, un’opera d’arte, 
+        serva efficacemente a combattere una malattia, un difetto, un pregiudizio sociale, a dimostrare una tesi, 
+        lo prova una serie quasi infinita di romanzi detti appunto <mentioned>sociali</mentioned>, che, se pure ebbero voga momentanea 
+        – nè certo per i loro pregi artistici – non valsero ad acquistare, a’ loro autori, fama durevole. 
+        Ma le difficoltà scompariscono quasi allorchè il romanziere, pur prefiggendosi un fine morale o politico, 
+        sa rimanere artista o ricavare gli effetti che più ha desiderato ottenere, non dalla dissertazione o dalla declamazione, 
+        ma dal rappresentare con obbiettività scrupolosa le persone, la classe, il vizio, su cui vuole di fermi l’attenzione del pubblico. 
+        Di che mirabili esempi ci porge la <term type="corrente">letteratura inglese contemporanea</term>. 
+        Se non è vero ciò che si dice, cioè che qualche romanzo di <persName>Carlo Dickens</persName> ha avuto la forza di provocare inchieste e voti del <orgName>Parlamento</orgName>, 
+        niuno potrà negare che le pagine del <title level="m">Martin Chuzzlewit</title>, della <title level="m">Little Dorrit</title>, degli <title level="m">Hard Times</title> ecc. 
+        non sieno mirabilmente adatte a produrre quelle correnti della pubblica opinione, le quali seppelliscono, 
+        sotto il peso dello sdegno e del ridicolo, le istituzioni tarlate, i furfanti che di esse si servono pe’ loro fini, gli sciocchi</p>
+    <p facs="pag2.0_par2">a cui par sacrilegio qualunque novità, - seppelliscono per sempre i pensionati privati, le prigioni per debiti, i falsi metodi educativi, 
+        i <foreign>Peeksniff</foreign>, i <foreign>Murdstone</foreign>, gli <foreign>aldermen Cnte</foreign>, i <foreign>Gradgrind</foreign>. Eppure che bei libri sono quelli, come dilettano, <mentioned>quanto commuovono</mentioned>! 
+        E chi dimenticherà mai, una volta letto il <title level="m">Jane Eyre</title> di <persName>miss Brönte</persName>, la pietà infinita, l’indignazione di cui lo riempirono quelle scene dell’orfanatrofio, 
+        così tristi e con tanta semplicità, direi quasi con tanto candore riprodotte?</p>
+    <p facs="pag2.0_par3">Chi sa queste cose, si aspetterebbe che una scrittrice inglese, note per altri libri, 
+        in fronte a’ quali usa porre lo pseudonimo di <persName type="pseudonym">Ouida</persName>, proponendosi di dipingere i mali, 
+        le miserie da cui è afflitta la popolazione delle campagne italiane, seguisse la via tracciata dagli eminenti romanzieri della sua patria. 
+        Niuno ignora, in <placeName>Italia</placeName>, che le classi rurali nostre versano in condizioni tutt’altro che liete: e se il romanzo di <persName type="pseudonym">Ouida</persName>, <title level="m">Un comune rurale in Italia</title> *, 
+        pure non riuscendo ad essere un’opera d’arte, ritraesse con sincerità ed esattezza quelle condizioni, non saremmo noi della <title level="j">Rassegna</title> gli ultimi a darle il meritato elogio. 
+        Ma <persName type="pseudonym">Ouida</persName> par si sia proposto, invece di uno studio coscienzioso della realtà, di accumulare fatti immaginari, non sai se più grotteschi o più tristi, 
+        per prenderne occasione di tirare a palle infuocate contro la nostra borghesia e l’amministrazione e il governo. 
+        E ci piace credere i personaggi del suo racconto sieno tutti così immaginari come gli eventi in esso narrati, che nessun preconcetto, 
+        nessuna antipatia personale si celi in fondo ai ritratti, poniamo, di <persName type="character">Gaspardo Nellemane</persName>, del <persName type="character">cavalier Durellazzo</persName>, di <persName type="character">Luca Finti</persName>.</p>
+    <p facs="pag2.0_nota">* <persName type="pseudonym">Ouida</persName>, <title level="m">Un comune rurale in Italia</title>. – <placeName>Firenze</placeName>, <orgName>G. Barbera</orgName>, <date when="1881">1881</date>.</p>
+    <p facs="pag2.0_par4">Adoperiamo un linguaggio duro, ma che non esprime, e non vogliamo esprima tutto lo stupore profondo, per non dir altro, 
+        in cui ci ha gettati questa lettura. L’<placeName>Italia</placeName> che <persName type="pseudonym">Ouida</persName> descrive, è un infelicissimo paese, preda di pochi astuti o violenti, 
+        dove la giustizia, l’onestà, il rispetto alle leggi dello Stato non esistono punto. 
+        Nella <placeName>Toscana</placeName>, che ella descrive, avvengono infamie quali appena si crederebbero avvenute ne’ più feroci tempi della storia nostra, 
+        e nelle contrade d’<placeName>Italia</placeName> peggio governate. Figuratevi: il padrone quasi assoluto del comune di <placeName>Santa Rosalia</placeName> è <persName type="character">messer Nellemane <addName type="epithet">segretario</addName></persName>, 
+        padrone da che ha fatto approvare dalla giunta <term type="tema">trecentonovantasei regolamenti</term>, 
+        i quali sottopongono all’arbitrio suo e di due guardie municipali la libertà, le sostanze, l’onore, la vita stessa di que’ terrazzani. 
+        <persName type="character">Messer Gaspardo</persName> vede la <persName type="character">Viola</persName>, una bella fanciulla, e vorrebbe farle la corte: poichè la trova restia, mercè i <term type="tema">trecentonovantasei regolamenti</term>, 
+        le manda in prigione il fidanzato, le getta sul lastrico il nonno, che impazzisce, le rovina la famiglia del suocero, 
+        dopo che ella ha sposato il suo <persName type="character">Carmelo</persName>, lo chiude in carcere e poi in un ricovero la vecchia zia. 
+        Il romanzo finisce come la nota tragedia: tutti i personaggi muoiono o son ridotti a menar vita peggiore della morte per opera del segretario e per virtù de’ regolamenti. 
+        E sì, che <persName type="character">Gaspardo</persName>, visti inutili i suoi tentativi per conquistar la <persName type="character">Viola</persName>, ha rinunziato a occuparsi più di lei. 
+        Fortuna che lo promuovono e lo traslocano, altrimenti, in pochi anni, <placeName>Santa Rosalia</placeName> sarebbe rimasta deserta di abitatori. E nessuno, niente, secondo l’A. si opporrebbe. 
+        Ma nè questo riassunto, nè una più lunga analisi darebbero idea esatta dello spirito con cui è concepito il libro; gioveranno quindi alcune citazioni. 
+        <quote>Il governo, secondo <persName type="character">Messer Nellemane</persName>… era un meccanismo delicato e perfezionato per ottenere dal pubblico tutto quello che se ne può ottenere; 
+        il pubblico è un capretto da spellare ecc. <persName type="character">Messer Nellemane</persName> non era ancora ministro, ma la pensava come un ministro</quote> (pag. 13). </p>
+
+    <p facs="pag3_par1">A proposito di una fontana distrutta:
+    <!-- articolo 2 pag 3 -->
+    <pb facs="pag3"/>
+    <quote>come i cani piccini imitano sempre i cani grossi, così i paesetti si dilettano a copiare le grand città,</quote>
+        o, in altri termini, <quote>perchè non avrebbero potuto far loro in <placeName>Santa Rosalia</placeName> quello che si sta facendo continuamente a <placeName>Roma</placeName>?</quote> (pag. 31). 
+        A proposito del taglio di un bosco: <quote>si può star sicuri che una volta prelevate dalla somma totale le <term type="tema">spese delle varie commissioni</term>, 
+        prima di tutto quella dei pezzi grossi, dei ministri di <placeName>Roma</placeName>, poi quella del prefetto della città vicina, 
+        e finalmente quella dei personaggi minori interessati… alla nazione il legname pei suoi arsenali non costò mai così caro ecc.</quote> (pag. 78). 
+        Le malattie dell’uva e delle rose, in <placeName>Italia</placeName> <quote>si conobbero soltanto quando furono stabiliti i gasometri (pag. 139)</quote> e si noti che parla così l’A. per conto proprio. 
+        <quote>La popolazione di <placeName>Pomodoro</placeName> credeva che il gas o il trombai fossero indizio di progresso e di prosperità. Molta gente più saggia dei Pomodoresi case nello stesso errore</quote> (pag.140). 
+        <quote>Non esiste nulla al mondo che possa paragonarsi… all’apatia di un Italiano <mentioned>del nuovo regime</mentioned>: dinanzi ai torti che si fanno al popolo, dinanzi alle sue sofferenze, egli conserva sempre un’<term type="tema">indifferenza assoluta, egoista e completa</term></quote>.
+        Perciò qualche volta <quote>vien fatto di desiderare che sia scossa e mandata in rovina dall’urto potente e fulmineo di un popolo vendicatore</quote> (pag. 145). 
+        <term type="tema">Se <persName type="character">Pippo</persName> non pagava, la legge gli avrebbe venduto finanche <quote>il letto sul quale dormiva</quote></term> (pag. 149)<quote>. Un <foreign>tramway</foreign> in campagna, o contemplato dal lato della sua crudeltà quando è trascinato dai cavalli, 
+        o da quello della bruttezza se ha la macchina a vapore, è una delle cose più abbominevoli che abbia finora concepite quel procreatore di mostri che si chiama <mentioned>progresso</mentioned>; 
+        e questo non tenendo conto del <term type="tema">pericolo pei bambini e del deturpamento della natura</term>. 
+        Ma la mente municipale è innamorata dei <foreign>tramways</foreign> e le piace di vederli svolgere le loro nefande rotaie nei luoghi ove nacque <persName>Virgilio</persName>, sulla tomba di <persName>Ferruccio</persName> o sui campi di battaglia di <persName>Scipione</persName> e di <persName>Annibale</persName></quote> (pag. 175). 
+        <quote>L’<placeName>Italia</placeName> è come il signor <persName>Gambetta</persName>: sebbene portino ambedue sulla testa il berretto frigio, ambedue sostengono il poliziotto e dicono al popolo: - Adoralo (pag. 187)</quote>. 
+        <quote>Si sparse la voce che in <placeName>Santa Rosalia</placeName> si aggirassero dei cani arrabbiati: queste voci nascono con molta facilità, perchè provvedono alle guardie molte pelli di cane da vendere… 
+        se praticate un tunnel in un monte e vi ci restano schiacciati una ventina di uomini, siete un pubblico benefattore… ma se accade che un cane morda qualcuno – oh! quanto è sacra allora la vita umana!</quote> (pag. 234).
+        <quote>Il mulino a vapore deturpava il paesaggio come una macchia orrenda, ed il suo brutto cammino di ferro vomitava esalazioni pestifere e vapori che offuscavano il verde della campagna e lo scintillar dell’acqua</quote> (pag. 242). 
+        <quote><persName type="character">Messer Luca Finti</persName>, insieme a suo suocero, stavano per mettere fuori un progetto inteso a trasformare le Catacombe di <placeName>Roma</placeName> in una ferrovia sotterranea</quote> (pag. 311) e ottennero la concessione, di cui la vendita 
+        <quote>fiorisce adesso in <placeName>Italia</placeName>, come rifioriva una volta quella delle indulgenze</quote>. <quote><term type="tema">Il mandare un ragazzo a fare il soldato è lo stesso che mandarlo in galera</term> – dice la gente di campagna, ed ha ragione… 
+        se la coscrizione non fa un malfattore d’ogni giovanetto sottoposto ad una simile maledizione, ciò dipende dal temperamento buono e mite della nazione e non dal sistema, che è una <mentioned>vera manifattura di demoni</mentioned></quote> (pag. 319).</p>
+    <p facs="pag3_par2">Queste invettive, queste esagerazioni non sai se più comiche o più atroci, tolgono valore anche alle poche osservazioni buone.
+        E ce ne rincresce, perchè noi stessi abbiamo più di una volta lamentato <term type="tema">abusi derivanti dalla legge e dagli ordinamenti amministrativi</term>. 
+        Come poi la <mentioned>favola</mentioned> non è, in fondo, se non il pretesto, l’A. si cura molto poco de’ personaggi; disserta o declama invece di dipingerli. Oltre a ciò, visto che la loro storia ha una base affatto inverosimile, 
+        che le sventure loro son puro frutto di un’immaginazione sovreccitata e irritata, non ci attraggono punto, non c’interessano. 
+        Conchiudendo, non sappiam proprio vedere a qual cosa possa giovare la traduzione d’un libro come questo.</p>
+    <p facs="pag3_par4">Ma parliamo di soggetti più ameni. <persName>Bruno Sperani</persName> ha raccolto otto novelle (<title level="m">Sotto l’incubo</title>), * in un volumetto, 
+        che si presenta come primo dei <title level="m">Nuovi elzeviri</title>. In verità nè il sesto nè i caratteri han molto di bello. 
+        I bozzetti di <persName>B. Sperani</persName> si leggono volentieri, perchè, con i pregi della facilità e del brio, 
+        hanno quello dell’analisi di situazioni e di sentimenti condotta con sura e con garbo. 
+        Ma le proporzioni del bozzetto non consentono all’analisi troppo spazio, 
+        ed è mestieri vincere il difetto naturale mercè un processo, diremo, di <mentioned>condensamento</mentioned>. 
+        L’A. non se n’è sempre servito, perciò in <title level="m">Sotto l’incubo</title> parecchi fatti rimangono inesplicabili; 
+        in <title level="m">Inutilità</title> non può non sembrare strano che un amore così potente, come quello a cui il pittore attribuisce la morte di <persName type="character">Carlotta</persName>, 
+        non si manifestasse con segni non dubbi; in <title level="m">Raffaele</title>, il delitto di <persName type="character">Carlotta</persName> (è un’altra) non ha la sua spiegazione artistica nella nuda frase: 
+        <quote>l’odio intenso</quote>. Assai meglio condotti, appunto perchè, nonostante la brevità della narrazione, 
+        ci è dato familiarizzarci un po’ co’ personaggi, conoscerli addentro, sono <title level="m">La Marietta</title> e <title level="m">Il vedovo</title> (che si collegano fra loro), 
+        <title level="m">Commedia fischiata</title>, <title level="m">Dall’Album di Elisa</title> e, superiore a tutti, secondo me, <title level="m">Saggezza</title>.</p>
+    <p facs="pag3_par5">Il sig. <persName>Giuseppe Bargilli</persName> ha cercato materia di novelle nelle leggende e nelle cronache antiche della <placeName>Sardegna</placeName> (<title level="m">In Sardegna</title>). 
+        ** Materia quasi sempre interessante, ma, a dirla schietta la narrazione è quasi sempre poco felice. 
+        I fatti si presterebbero assai, ma l’A. non riesce, narrandoli, a scuotere la nostra immaginazione, nè a commuoverci. 
+        Perchè egli li tratta a guisa di temi da scuola, che occorra ampliare, abbellire; 
+        non da artista che si trasporti ne’ tempi andati e ce ne dia l’impressione, che evochi i fantasmi del passato e di fantasmi li trasformi in persone, 
+        delle quali noi possiamo sentir battere il cuore con simpatia o almeno con curiosità vera. 
+        <persName type="character">Usca</persName>, <persName type="character">Giovanna di Sanluri</persName>, <persName type="character">Marcuza</persName>, ci passano innanzi senza lasciar orma di sè nella nostra memoria, 
+        tranne il rincrescimento di veder la leggenda e la cronaca, nella sua genuina semplicità, più bella, più poetica del racconto moderno. 
+        Aggiungi la forma stentata, arida, e certe gonfiezze di stile che annunziano non molta maturità. 
+        Ecco una descrizione: <quote>Quella donna era bella come <persName type="character">Giunone</persName>… Pallido avea il bellissimo volto, nel quale splendevano di luce divina due occhi nerissimi e umidi. 
+        Le labbra, rosee e semiaperte, lasciavano vedere due fila di denti più preziosi delle perle più pure; 
+        i capelli fini, neri come l’ala di un corvo, le contornavano la fronte superba e in lunghe trecce si posavano sopra le spalle. 
+        Il corpo perfetto teneva avvolto in una bruna veste che parea la avvolgesse in un’aureola di mestizia. 
+        Questa donna era <persName type="character">Adelasia</persName>, ecc. (pag. 59).</quote> Si noti che già si sapeva che quella donna era <persName type="character">Adelasia</persName>. 
+        Altrove si legge: <quote>Ed <persName type="character">Ulrico</persName>, sì dicendo, cinse con un braccio la vita flessuosa di <persName type="character">Usca</persName>, e, piegando il capo, posò sulla fronte purissima di lei un bacio, 
+        che certo dovè far sorridere la <addName type="epithet">casta Dea</addName> che versava la sua luce di argento sopra le teste dei due innamorati… 
+        Un secondo bacio andò a posarsi sopra i morbidi capelli di quella cara creatura. 
+        Per un istante quelle due giovani esistenze, avvinte dalla rosea catena dei loro affetti, subirono il fascino dell’amore indiviso e dimenticarono la vita</quote> (pag. 89). 
+        E più in là: <quote><persName type="character">Medea</persName> non doveva essere così terribilmente bella, allorquando pre
+        <!-- articolo 2 pag 4 -->
+        parava il cinto funosto che dovea uccidere la rivale, come la era <persName type="character">Usca</persName> in quel momento</quote> (pag. 95). 
+        Queste reminiscenze classiche fanno il più curioso effetto in un libro <mentioned>romantico</mentioned>. 
+        Esso, come si legge sul frontespizio, è già alla seconda edizione.</p>
+    <p facs="pag4_par2">Non si dimenticano per un pezzo le figure che ci presenta il signor <persName>Nicola Misasi</persName> ne’ suoi <title level="m">Racconti Calabresi</title>. 
+        * Figure spesso truci, fatti quasi sempre terribili, storie di odii e di vendette sanguinose che rilevano, per dirla con una frase dell’A., 
+        <quote><term type="tema">la vigorosa e vergine natura calabrese</term></quote> la quale anche nella colpa <quote>conserva l’impronta caratteristica di energia e di fierezza</quote>.
+        Il lettore si sente incatenato, segue la narrazione con la più viva curiosità, perchè gli si rilevano costumi, pregiudizi, credenze e soprattutto passioni di cui, 
+        se pure ha sentito parlare, non s’è mai potuto render conto esatto come può ora, che ne ha innanzi non un’arida enumerazione, ma una vivace rappresentazione. 
+        C’è, dunque, in questo libro, l’interesse proprio della materia, del contenuto, e c’è innegabile l’abilità di A., 
+        il quale descrive i paesaggi, le usanze, la case, le vesti ecc. de’ contadini calabresi con molta evidenza, e sa dar vita e movimento ai suoi personaggi. 
+        Pregi grandi, e che fanno passar sopra a qualche lieve menda, per esempio alle ripetizioni di certi particolari. 
+        L’A. ha inoltre il merito di darci uno studio sociale davvero, ma di subordinare il suo fine all’esigenze dell’arte. 
+        Le sue opinioni, poichè le ha esposte nel primo scritto (<title level="m">Brigantaggio</title>), le sue intenzioni, poichè le ha indicate in una specie di proemio (<title level="m">Pria d’incominciare</title>) ai <title level="m">Drammi Calabresi</title>, 
+        le sa far tacere allorquando ha da descrivere o da raccontare, nè permette che si frappongano importune tra i personaggi e il lettore. 
+        Solo una volta si fa vincere dalla passione, ed è quando, dopo ver narrato la dolorosa fine di <persName>Pietro Vercillo</persName> (<title level="m">Triste ricordo</title>) 
+        e le prove di amore sincero che dette alla memoria di lui la <persName>Lidina</persName>, esclama: <quote>O voi che mi leggete, so bene che un incredulo sorriso vi sfiora le labbra: 
+        o vaga fanciulla che conti gli amanti a dozzine</quote> ecc. È una lunga pagina, tutta acqua ghiaccia gettata sulla nostra commozione.</p>
+    <p facs="pag4_par3">Il <persName>Misasi</persName> pubblicherà tra poco un’altra serie di racconti calabresi, intitolata: <title level="m">I signori.</title></p>
+    </div>
+
+    <!-- articolo 2 pag 3 -->
+    <div type="articolo2.1">
+    <p facs="pag3_note">* <persName>Bruno Sperani</persName>. <title level="m">Sotto l’incubo</title>. <placeName>Cesena</placeName>, <orgName>Gargano</orgName>, <date when="1881">1881</date>.</p>
+    <p facs="pag3_note">** <persName>Giuseppe Bargilli</persName>. <title level="m">In Sardegna</title>. <placeName>Bologna</placeName>, <orgName>Zanichelli</orgName>, <date when="1881">1881</date>.</p>
+    <p facs="pag4_firma"><persName>LIBERO</persName>.</p>
+    </div>
+
+    <!-- bibliografia 1 -->
+    <div type="biblio1">
+    <pb facs="biblio1"/>
+    <p facs="biblio1_titolo"><persName>Adolfo Borgognoni</persName>, <title level="a">La canzone « Spirto gentil. »</title> - <placeName>Ravenna</placeName>, <orgName>fratelli David</orgName>, <date when="1881">1881</date>.</p>
+    <p facs="biblio1_par1">Fu sempre incerto e disputato a chi fosse diretta la Canzone del <persName>Petrarca</persName> <title level="a">Spirto gentil</title>. 
+        Il più antico de’ commentatori, <persName>Antonio da Tempo</persName>, la dà per intitolata a un Senatore di Roma, senza dir chi. 
+        Il <persName>Filelfo</persName> a <persName>Pandolfo Malatesta</persName>: poi, il <persName>Minturno</persName>, il <persName>Gesualdo</persName>, il <persName>Vellutello</persName>, pur ricordando il primo una opinione favorevole a <persName>Stefano Colonna</persName>, 
+        a un’altra a <persName>Carlo IV</persName>, l’assegnarono a <persName>Cola di Rienzi</persName>. Ma nel 1764 il <persName>De Sade</persName> la volle restituire a <persName>Stefano Colonna</persName>, non però al vecchio, 
+        ma al giovane, e questa opinione fu rimessa fuori recentemente, prima da <persName>Salvador Betti</persName> e poi con migliori argomenti dal <persName>Carducci</persName> nel suo <title level="m">Saggio di un testo e commento nuovo</title> (<placeName>Livorno</placeName>, <orgName>Vigo</orgName>, <date when="1876">1876</date>), 
+        mentre il Re ed il <persName>Fracassetti</persName> virilmente combattevano a pro del tribuno. Le argomentazioni del <persName>Carducci</persName> parvero stringentissime nel ritogliere la <title level="m">Canzone</title> a <persName>Cola</persName>, non così nell’attribuirla al <persName type="epithet">giovane Colonna</persName>. 
+        Il prof. <persName>D’Ancona</persName> in una <title level="a">Lettera</title> al <persName>Fracassetti</persName>, ristampata anche negli <title level="m">Studi di critica e storia letteraria</title> (<placeName>Bologna</placeName>, <orgName>Zanichelli</orgName>, <date when="1880">1880</date>), 
+        dimostrò che i documenti sincroni non consentivano di riportare la poesia al <date when="1335">1335</date>, nè riferirla ad un immaginario ufficio di Senatore sostenuto da <persName>Stefanuccio Colonna</persName>. 
+        Il signor <persName>Labruzzi</persName> propose allora il nome di <persName>Paolo Annibaldi</persName>, ma questa opinione non incontrò favore: e si stava sempre incerti fra quello che aveva concluso il <persName>Carducci</persName> contro a <persName>Cola</persName>, 
+        e quello che aveva provato il <persName>D’Ancona</persName> contro a <persName type="epithet">Stefano juniore</persName>. Or ecco il prof. <persName>Borgognoni</persName>, che, in una lettera al <persName>Carducci</persName>, sembra aver trovato una soluzione ammissibile da tutte le parti contendenti, 
+        proponendo non già il giovane ma il <persName type="epithet">vecchio Stefano</persName> quale eroe della sublime Canzone petrarchesca. 
+        Ponendo mente anche al posto ch’essa occupa nelle <title level="m">Rime</title> del <persName>Petrarca</persName> secondo l’antica distribuzione del <title level="m">Canzoniere</title>, 
+        egli la riferirebbe al <date when="1339">1339</date> quando appunto <persName>Stefano Colonna</persName> fu dal voto popolare innalzato all’ufficio di primo rettore di <placeName>Roma</placeName>. 
+        Ognun sa la reverenza che il <persName>Petrarca</persName> portava a quell’illustre vecchio, nel quale sembravagli vedere l’immagine vivente degli antichi Romani, e di quanto lodi egli lo ricolmi nelle <title level="m">Rime</title> e nell’<title level="m">Epistolario</title>: 
+        perciò crediamo che la soluzione proposta dal valente professore ravennate sia tale da dover raccogliere i suffragi degli imparziali.</p>
+    </div>
+
+    <!-- bibliografia 2 -->
+    <div type="biblio2">
+    <pb facs="biblio2"/>
+    <p facs="biblio2_titolo"><persName>L. Corner</persName>, <title level="a">Del Sentimento della Natura nel poema di Lucrezio. Studio critico.</title> – <placeName>Venezia</placeName>, <orgName>Antonelli</orgName>, <date when="1881">1881</date>.</p>
+    <p facs="biblio2_par1">È uno studio di diciotto paginette, scritto per occasione; sebbene non si capisca troppo bene questa occasione quale sia. 
+        È probabile che il giovane autore abbia con esso voluto acquistare il diritto di cittadinanza nella repubblica letteraria; 
+        diritto che si ottiene così facilmente oggidì coi saggi critici, come un tempo co’ sonettini e co’ madrigali. 
+        Il <persName>Corner</persName> non gusta solo le sovrane bellezze del poema di <persName>Lucrezio</persName>, che invaghirono di sè tanti critici. 
+        Conosce e cita anche gli studi del <persName>Martha</persName> e del <persName>Trezza</persName>. Pare che ignori il <persName>Sellar</persName> e il <persName>Munro</persName> e qualche altro amatore del suo grande poeta. 
+        Certo è che distribuendo a’ popoli antichi e a’ loro poeti lodi o biasimi troppo arditi, non sempre ripete quelli dei giudici più autorevoli; 
+        non mai conforta i suoi propri di sufficienti prove.</p>
+    <p facs="biblio2_par2">Nessuno gli negherà l’importanza del mito <quote>nella storia dello sviluppo <mentioned>psicologico e intellettuale</mentioned> dei popoli antichi</quote> 
+        e in particolare (egli dice in generale) de’ popoli indoeuropei. 
+        Ma come consentirgli che <quote>il sentimento della natura</quote> abbia attecchito e preso salde radici specialmente nel popolo greco? 
+        <persName>Valmiki</persName> e <persName>Calidasa</persName> più di <persName>Omero</persName> e di <persName>Sofocle</persName> e insomma l’<placeName>India</placeName> più che la <placeName>Grecia</placeName> è amorosa della natura. 
+        Gli stessi Romani, utilitari tanto, ebbero nondimeno cara la vita rustica assai più de’ Greci! 
+        E prima e dopo <persName>Lucrezio</persName>, che, in certo senso, la cantò meglio di tutti, i poeti del <placeName>Lazio</placeName> ebbero parole di affetto intenso per la libera pace dei campi e delle salve. 
+        Ma dall’altra parte è proprio inesatto che l’indole greca, trionfatrice nella scoltura meglio che in ogni altra arte bella, abbia avuto qualche cosa di <quote>vaporoso</quote>. </p>
+    <p facs="biblio2_par3">Non neghiamo nè ingengo, nè gusto al signor <persName>Corner</persName>. 
+        Ma vorremmo in lui maggiore severità di studi; e ci dispiacciono le sue affollate affermazioni, spesso vaghe e gratuitamente inesatte; 
+        per combattere le quali ci bisognerebbero ben più di diciotto paginette.</p>
+    </div>
+
+    <!-- notizie -->
+    <div type="notizie">
+    <pb facs="notizie"/>
+    <p facs="notizie_par1">- Annunziamo che il prof. <persName>Francesco De Sanctis</persName>,
+        già ministro della pubblica istruzione, sta dottando le sue memorie.</p>
+    <p facs="notizie_par2">- Dalla libreria della <orgName><foreign>Société bibliographique</foreign></orgName> è uscito il primo volume della <title level="m">Histoire de Charles VII</title> 
+        del sig. <persName>G. Du Fresne de Beaucourt</persName>: ha per sottotitolo: <title type="sub">Le Dauphin, <date from="1403" to="1422">1403-1422</date></title>. 
+        L’intiera opera formerà 5 volumi e col quinto ci sarà un albo contenente ritratti, facsimili e carte.</p>
+    <p facs="notizie_par3">- In <placeName>Francia</placeName> si tratta di fondare una <orgName>Società storica</orgName>, 
+        per creare un circolo che serva di centro di riunione e di legame comune a tutti quelli che si occupano 
+        di studi storici o che s’interessano agli studi storici compresi nel senso il più largo.</p>
+    <p facs="notizie_par4">- Il <persName>Barone d’Estourne les de Constant</persName> ha scritto al direttore dell’<orgName><foreign>Academy</foreign></orgName> 
+        che egli come erede e rappresentante del nome di <persName>Beniamino Constant</persName> è costretto a procedere 
+        giudizialmente contro il possessore e l’editore delle <quote><title level="m">Lettere di Beniamino Constant a Mme Récamier</title></quote> 
+        di cui si fece, non l:a guari, la pubblicazione.</p>
+    <p facs="notizie_par5">Alla libreria Weidmann, di <placeName>Berlino</placeName>, esce il primo volume di una settima edizione 
+        della Storia romana di <persName>Teodoro Mommsen</persName> (in S, x, e 942 pagine con una carta). 
+        Questo volume va fino alla battaglia di <placeName>Pidna</placeName>.</p>
+    <p facs="notizie_par6">- La signora <persName>Garfield</persName> pubblicherà fra breve una Vita di suo marito e una raccolta di scritti letterari di lui.</p>
+    <p facs="notizie_par7">- Si è pubblicato in <placeName>Grecia</placeName> una Storia dell’insurrezione della <placeName>Macedonia</placeName> nel <date when="1821">1821</date> di <persName>Nicola Filippide</persName>. (<foreign>Revue critique</foreign>)</p>
+    <p facs="notizie_firma1"><persName>Sidney Sonnino</persName>, Direttore Proprietario.</p>
+    <p facs="notizie_firma2"><persName>Pietro Pampaloni</persName>, Gerente responsabile.</p>
+    <p facs="notizie_data"><placeName>Roma</placeName>, <date when="1881">1881</date> - Tipografia Barbèra.</p>
+    </div>
+</body>
+</text>
+</TEI>

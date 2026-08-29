@@ -1,0 +1,256 @@
+/* Margini laterali per tutto il contenuto */
+body {
+    margin: 0 auto;
+    padding: 20px 40px;
+    max-width: 1200px;
+    background-color: #deecda;
+}
+
+/* Titoli */
+h1, h2, h3 {
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-weight: bold;
+    color: #1e451c;
+}
+
+/* Paragrafi e testo */
+body, p, .curatore, .pubblicazione {
+    font-family: Palatino, 'Palatino Linotype', 'Book Antiqua', 'Times New Roman', serif;
+    font-weight: normal;
+    line-height: 1.5;
+}
+
+/* Centratura dell'header */
+.header {
+    text-align: center;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+.header h1 {
+    margin-bottom: 10px;
+    font-size: 30px;
+    font-style: italic;
+}
+
+.header h2 {
+    margin-top: 0;
+    margin-bottom: 15px;
+    font-size: 20px;
+    font-style: italic;
+}
+
+.header .curatore .pubblicazione {
+    font-size: 15px;
+}
+
+/* Barra di navigazione */
+.navbar {
+    display: flex;
+    justify-content: space-evenly;
+    background-color: #2f6630; 
+    padding: 2px;
+    flex-wrap: wrap;
+    margin-bottom: 40px;
+    width: 100vw;
+    position: relative;
+    left: 50%;
+    right: 50%;
+    margin-left: -50vw;
+    margin-right: -50vw;
+}
+
+.navbar a {
+    color: white; 
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-weight: bold;
+    font-style: italic;
+    text-decoration: none;
+    padding: 5px 15px;
+    font-size: 16px;
+    font-weight: 500;
+    transition: all 0.3s ease;
+    border-radius: 5px;
+    text-align: center;
+}
+
+.navbar a:hover {
+    background-color: #1e451c; 
+    transform: translateY(-2px);
+}
+
+@media (max-width: 768px) {
+    .navbar {
+        flex-direction: column;
+        align-items: center;
+    }
+    
+    .navbar a {
+        width: 80%;
+        margin: 5px 0;
+    }
+}
+
+/* Gestire lo spazio */
+#metadati {
+    margin-bottom: 40px;
+}
+
+#articolo1 {
+    margin-bottom: 40px;
+}
+
+#articolo2 {
+    margin-bottom: 40px;
+}
+
+#bibliografia {
+    margin-bottom: 40px;
+}
+
+#notizie {
+    margin-bottom: 40px;
+}
+
+/* Stili per gli elementi TEI */
+.section h3 {
+    font-weight: bold;
+    margin: 10px 0;
+    font-style: italic;
+}
+
+.libro, .rivista {
+    font-style: italic;
+}
+
+.sottotitolo {
+    font-style: italic;
+}
+
+.citazione {
+    font-style: italic;
+}
+
+/* Galleria di immagini */
+.gallery {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    padding: 20px;
+}
+
+.image-container {
+    flex: 0 0 auto;
+    width: 200px;
+    text-align: center;
+    background-color: #f9f9f9;
+    border-radius: 8px;
+    padding: 10px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease;
+}
+
+.image-container:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+.image-container img {
+    width: 100%;
+    height: auto;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.image-container .caption {
+    margin: 10px 0 5px;
+    font-size: 14px;
+    font-weight: 500;
+    color: #555;
+}
+
+.image-container img:active {
+    transform: scale(1.05);
+}
+
+/* Modal per l'immagine ingrandita */
+.modal {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.9);
+    z-index: 1000;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+}
+
+.modal-content {
+    position: relative;
+    max-width: 90%;
+    max-height: 90%;
+    text-align: center;
+    cursor: default;
+}
+
+.modal-image {
+    max-width: 100%;
+    max-height: 80vh;
+    border-radius: 5px;
+    box-shadow: 0 5px 25px rgba(0, 0, 0, 0.5);
+}
+
+.modal-caption {
+    color: white;
+    font-size: 16px;
+    margin-top: 15px;
+    padding: 10px;
+    background-color: rgba(0, 0, 0, 0.7);
+    border-radius: 5px;
+    display: inline-block;
+}
+
+.close {
+    position: absolute;
+    top: -40px;
+    right: 0;
+    color: white;
+    font-size: 35px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: color 0.3s;
+}
+
+.close:hover {
+    color: #ccc;
+}
+
+@media (max-width: 768px) {
+    .image-container {
+        width: 150px;
+    }
+}
+
+.gallery-fixed {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+    gap: 15px;
+    padding: 20px;
+}
+
+.gallery-fixed .image-container {
+    width: 180px;
+    text-align: center;
+}
+
+.gallery-fixed img {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 5px;
+}
